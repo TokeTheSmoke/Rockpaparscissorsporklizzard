@@ -5,4 +5,5 @@ Scores are tracked, and the first to reach 5 victories wins the match.
 The game begins with a simple menu offering play or exit options.
 Invalid inputs are handled with basic checks.
 The rule logic is implemented using a clean 5×5 results matrix.
-Compile with gcc game.c -o game and run ./game to start playing.
+Compile with clang main.c -o main.exe and run ./main.exe to start playing.
+//FINAL
